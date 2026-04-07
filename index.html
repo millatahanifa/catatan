@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catatan Keuangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- KIRI -->
+  <div class="input-box">
+    <h2>Catatan Keuangan</h2>
+
+    <input type="date" id="tanggal">
+    <input type="text" id="nama" placeholder="Nama">
+    <input type="number" id="jumlah" placeholder="Jumlah">
+
+    <select id="tipe">
+      <option value="masuk">Pemasukan</option>
+      <option value="keluar">Pengeluaran</option>
+    </select>
+
+    <button onclick="tambahData()">Tambah</button>
+  </div>
+
+  <!-- KANAN -->
+  <div class="data-box">
+    <div class="box">
+      <h3>Pemasukan</h3>
+      <ul id="listMasuk"></ul>
+    </div>
+
+    <div class="box">
+      <h3>Pengeluaran</h3>
+      <ul id="listKeluar"></ul>
+    </div>
+  </div>
+
+</div>
+
+<!-- SALDO -->
+<h2 id="saldo">Saldo: Rp 0</h2>
+
+<script src="script.js"></script>
+</body>
+</html>
